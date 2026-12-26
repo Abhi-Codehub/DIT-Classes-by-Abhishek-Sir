@@ -98,3 +98,24 @@ class Solution {
 }
 Time -- O(N)
 Space -- O(N)
+
+Question - 3
+Max Consecutive One's
+LeetCode - 485
+class Solution {
+    public int findMaxConsecutiveOnes(int[] nums) {
+        int count = 0;
+        int maxCount = 0;
+        for (int i = 0; i < nums.length; i++) {
+            if (nums[i] == 1) {
+                count++;
+            } else {
+                count = 0;
+            }
+            maxCount = Math.max(maxCount, count);
+        }
+        return maxCount;
+    }
+}
+Time -- O(N)
+Space -- O(1)

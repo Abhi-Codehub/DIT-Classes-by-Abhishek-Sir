@@ -82,3 +82,5 @@ class Solution {
         return maxSum;
     }
 }
+TIME - O(N)
+SPACE - O(1)

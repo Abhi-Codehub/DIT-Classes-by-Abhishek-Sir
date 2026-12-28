@@ -184,7 +184,7 @@ class Solution {
     }
 }
 
-Time - O(N^2)
+Time - O(N^2 + O(N))
 Space - O(N)
 
 Optimal 

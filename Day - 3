@@ -119,3 +119,27 @@ class Solution {
 
 Time - O(N)
 Space - O(N)
+
+
+STRINGS 
+Question - 3
+Valid Anagram 
+LeetCode 242 
+Using sorting 
+class Solution {
+    public boolean isAnagram(String s, String t) {
+        char[] arr1 = s.toCharArray();
+        char[] arr2 = t.toCharArray();
+
+        Arrays.sort(arr1);
+        Arrays.sort(arr2);
+
+        if(Arrays.equals(arr1, arr2)){
+            return true;
+        }
+        return false;
+    }
+}
+
+Time - O(NLogN)
+Space - O(N)

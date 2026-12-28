@@ -199,3 +199,6 @@ class Solution {
 
     }
 }
+Time - O(N^2)
+Space - O(N)
+

@@ -89,3 +89,57 @@ class Solution {
 
 Time -- O(N)
 Space -- O(N)
+
+RECURSION 
+Question - 4 
+Factorial of a Number 
+
+class {
+    static void int factorial(int n){
+        // base condition 
+        if(n == 0 || n == 1) return 1;
+        // logic 
+        return n * factorial(n - 1);
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        System.out.println(factorial(n));
+    }
+}
+
+Time -- O(2^N)
+Space -- O(N)
+
+Question - 5
+Fibonacci Series 
+class Solution {
+    public int fib(int n) {
+        // base condition 
+        if(n == 0) return 0;
+        if(n == 1) return 1;
+        // logic 
+        return fib(n - 1) + fib(n - 2);
+    }
+}
+
+Time -- O(2^N)
+Space -- O(N)
+
+
+Question - 6 
+Binary String without Consective 1's 
+class Solution {
+    int countStrings(int n) {
+        // code here
+        // base condition
+        if(n == 1) return 2;
+        if(n == 2) return 3;
+        // logic 
+        return countStrings(n - 1) + countStrings(n - 2);
+    }
+}
+
+Time -- O(2^N)
+Space -- O(N)
+
